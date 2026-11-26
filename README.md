@@ -8,7 +8,7 @@ I have worked with Sophos Endpoint Protection before, and I wanted to learn the 
 
 ## Setup
 
-- A Windows 10 Home laptop used as the lab endpoint
+- A Windows 10 laptop used as the lab endpoint
 - Sophos Fusion free trial with the endpoint agent installed on the laptop
 - Investigation with Live Discover (osquery) and the alerts in Fusion
 
@@ -44,6 +44,6 @@ lab-setup.md/  how the lab was built
 
 ## Safety
 
-All activity was simulated on a single Windows 10 laptop that I own, using harmless commands and the standard EICAR test file. No real malware was used. The test account and scheduled task were deleted afterward, and the agent was removed at the end of the trial. Tenant names, email addresses, and device identifiers have been removed from the screenshots.
+All activity was simulated on a single Windows laptop that I own, using harmless commands and the standard EICAR test file. No real malware was used. The test account and scheduled task were deleted afterward.
 
 The queries in this repository are my own work, written for learning. For production-grade hunting queries, see the community collection shared by the Sophos Rapid Response team.
