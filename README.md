@@ -38,9 +38,8 @@ EDR investigation, osquery and SQL queries, threat hunting, incident documentati
 ```
 incidents/   one report per scenario
 queries/     the osquery searches I used
-screenshots/ redacted evidence
-lab-setup.md how the lab was built
-fusion-in-plain-english.md  a short explainer of Sophos Fusion
+screenshots/  queries and the results
+lab-setup.md/  how the lab was built
 ```
 
 ## Safety
