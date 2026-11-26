@@ -1,7 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# Force GitHub to detect SQL, Bash, and PowerShell
+# Force GitHub to detect SQL and PowerShell
 *.sql linguist-detectable=true
-*.sh linguist-detectable=true linguist-language=Shell
 *.ps1 linguist-detectable=true linguist-language=PowerShell
